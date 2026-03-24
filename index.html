@@ -2,38 +2,43 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>PickWise MVP</title>
+  <title>PickWise</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <div class="container">
 
-<p style="text-align:center; color:#666;">
-  Escanea o escribe un producto
-</p>
-
   <h1>PickWise 🛒</h1>
+  <p>Escribe el nombre del producto</p>
 
-  <input type="text" id="barcode1" placeholder="Producto 1">
-  <input type="text" id="barcode2" placeholder="Producto 2">
+  <!-- PRODUCTO 1 -->
+  <input 
+    type="text" 
+    id="barcode1" 
+    placeholder="Ej: Nutella"
+    oninput="buscarSugerencias(this.value, 1)"
+  >
+  <div id="sugerencias1" class="sugerencias"></div>
 
-  <button onclick="iniciarEscaneo(1)">📷 Escanear producto 1</button>
-  <button onclick="iniciarEscaneo(2)">📷 Escanear producto 2</button>
+  <!-- PRODUCTO 2 -->
+  <input 
+    type="text" 
+    id="barcode2" 
+    placeholder="Ej: Coca Cola"
+    oninput="buscarSugerencias(this.value, 2)"
+  >
+  <div id="sugerencias2" class="sugerencias"></div>
 
   <button onclick="compararProductos()">Comparar</button>
-
-  <div id="scanner" style="margin-top:20px;"></div>
 
   <div id="resultado"></div>
 
 </div>
 
-<!-- Librería -->
-<script src="https://unpkg.com/quagga/dist/quagga.min.js"></script>
-
-<!-- Tu JS -->
-<script src="script.js"></script>
+<!-- 🔥 IMPORTANTE: forzar actualización -->
+<script src="script.js?v=10"></script>
 
 </body>
 </html>
