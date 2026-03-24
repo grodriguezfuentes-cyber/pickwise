@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>PickWise MVP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<p style="text-align:center; color:#666;">
+  Escanea o escribe un producto
+</p>
+
+  <h1>PickWise 🛒</h1>
+
+  <input type="text" id="barcode1" placeholder="Producto 1">
+  <input type="text" id="barcode2" placeholder="Producto 2">
+
+  <button onclick="iniciarEscaneo(1)">📷 Escanear producto 1</button>
+  <button onclick="iniciarEscaneo(2)">📷 Escanear producto 2</button>
+
+  <button onclick="compararProductos()">Comparar</button>
+
+  <div id="scanner" style="margin-top:20px;"></div>
+
+  <div id="resultado"></div>
+
+</div>
+
+<!-- Librería -->
+<script src="https://unpkg.com/quagga/dist/quagga.min.js"></script>
+
+<!-- Tu JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
